@@ -1,16 +1,15 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Pro Expense Tracker
+A modern, responsive Expense Management Application built with React.js and Tailwind CSS. This app allows users to track their daily income and expenses with specific categories and dates.
+🚀 Live Demo
+Check out the live application here: [https://my-expense-tracker-sumit.netlify.app
+✨ Key Features
+Real-time Tracking: Instant balance updates as you add or delete transactions.
+Smart Categorization: Organize spending into Food, Shopping, Rent, Salary, Entertainment, and more.
+Date Selection: Record exactly when each transaction occurred.
+Persistent Data: Uses Local Storage to ensure your data stays saved even after a page refresh.
+Modern UI: Clean, minimalist design powered by Tailwind CSS.
+Mobile Responsive: Fully optimized for all screen sizes (Mobile, Tablet, and Desktop).
+🛠️ Tech Stack
+Library: React.js (Vite)
+Styling: Tailwind CSS (Utility-first framework)
+State Management: React Hooks (useState, useEffect)
